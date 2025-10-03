@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio - Content Creator & Script Writer</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      background: #f4f4f9;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: #222;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.5em;
+    }
+    header p {
+      font-size: 1.2em;
+      margin-top: 10px;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #0077b6; 
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      padding: 14px 20px;
+      display: block;
+    }
+    nav a:hover {
+      background: #0096c7; 
+    }
+    section {
+      padding: 30px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .about, .experience, .contact {
+      margin-bottom: 20px;
+    }
+    h2 {
+      margin-bottom: 15px;
+      font-size: 2em;
+      color: #222;
+    }
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      margin-bottom: 15px;
+    }
+    .about-content {
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .about-content img {
+      max-width: 200px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .about-text {
+      flex: 1;
+    }
+    .contact a {
+      color: #007bff;
+      text-decoration: none;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #222;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>My Portfolio</h1>
+    <p>Content Creator | Story Writer</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <div class="card about-content">
+      <img src="screenshot.png" alt="Screenshot">
+      <div class="about-text">
+        <p>Hello! I am a passionate content creator specializing in <strong>story writing</strong>. My creative journey started with writing engaging stories on <strong>Wattpad</strong> and has grown to include working on a <strong>short film project</strong>. I focus on creating compelling narratives that connect with audiences emotionally and meaningfully. </p>
+        <p>I specialize in crafting character-driven plots, exploring human emotions, and developing unique story ideas that inspire and entertain. Beyond just writing, I enjoy brainstorming concepts, editing drafts, and polishing narratives to make them impactful and relatable.</p>
+        <p>As I continue to grow as a <b>content creator</b>, my goal is to work on projects that challenge me creatively, whether it's in <b>long-form writing, scriptwriting,</b> or <b>digital storytelling</b>. I believe that stories have the power to spark emotions, build communities, and leave a lasting impact—and I strive to create content that does exactly that.</p>
+        </div>
+    </div>
+  </section>
+
+  <section id="experience" class="experience">
+    <h2>Experience</h2>
+    <div class="card">
+     <h3>Story Writer - Wattpad</h3>
+     <p>Published engaging stories on <b>Wattpad</b> that explored themes of love, friendship, and personal growth, gaining recognition and building a dedicated reader base. 
+        Focused on creating memorable characters, emotional depth, and plot twists that kept readers hooked. 
+        Through consistent writing and interaction with the community, I developed strong storytelling skills and the ability to understand audience preferences, 
+        which helped me refine my craft as a writer.</p>
+    </div>
+    <div class="card">
+    <h3>Short Film - Writer</h3>
+  <p>Conceptualized and wrote the script for a <b>short film</b>, transforming creative ideas into compelling <b>visual storytelling</b>. 
+      Focused on strong character development, engaging dialogues, and emotional depth to create a story that connected with the audience. 
+      Collaborated closely with the director, actors, and production team to align the script with the visual narrative, ensuring the story was impactful on screen. 
+      This experience strengthened my skills in <b>scriptwriting, teamwork</b>, and <b>adapting written content</b> for cinematic expression.</p>
+    </div>
+
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <div class="card">
+      <p>If you'd like to collaborate or learn more about my work, feel free to reach out!</p>
+      <p>Email: <a href="mailto:gireeshakolli77@gmail.com">gireeshakolli77@gmail.com</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 My Portfolio. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    // Simple smooth scroll effect
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
